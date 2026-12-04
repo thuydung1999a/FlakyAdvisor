@@ -1,0 +1,13 @@
+{
+ "models": {
+  "openai": "gpt-6.1-sol",
+  "gemini": "gemini-4-argon",
+  "claude": "claude-haiku-5-5",
+  "deepseek": "deepseek-flash",
+  "llama": "meta-llama/Llama-3.1-8B-Instruct"
+ },
+ "shots_per_class": 1,
+ "prompt_zs": "69530b28",
+ "prompt_fs": "769ec363",
+ "finished": "2026-11-18T09:15:26"
+}

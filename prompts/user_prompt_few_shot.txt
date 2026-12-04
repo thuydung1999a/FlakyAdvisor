@@ -1,0 +1,45 @@
+Categories (choose from exactly these six labels):
+- "Async Wait": the test starts asynchronous work (threads, futures, callbacks, remote calls) and does not wait for it reliably (fixed sleep, short timeout, polling).
+- "Concurrency": nondeterminism from the interaction of threads: data races, atomicity violations, deadlocks, unsynchronized shared data.
+- "Time": the outcome depends on wall-clock time, time zone, locale of dates, timing precision or elapsed-time thresholds.
+- "UC": the test assumes a fixed iteration order of an unordered collection or API (HashMap, HashSet, JSON/reflection field order, directory listing).
+- "TOD": the outcome depends on the order tests run in, because of shared state set or left behind by other tests (static fields, files, global configuration, singletons).
+- "Non-flaky": the test is deterministic; there is no flakiness cause.
+
+Here are labeled examples of flaky tests:
+Example 1:
+```java
+<DEMONSTRATION_1_TEST_METHOD_BODY>
+```
+Answer: {"ranking": ["<DEMONSTRATION_1_LABEL>"]}
+
+Example 2:
+```java
+<DEMONSTRATION_2_TEST_METHOD_BODY>
+```
+Answer: {"ranking": ["<DEMONSTRATION_2_LABEL>"]}
+
+Example 3:
+```java
+<DEMONSTRATION_3_TEST_METHOD_BODY>
+```
+Answer: {"ranking": ["<DEMONSTRATION_3_LABEL>"]}
+
+Example 4:
+```java
+<DEMONSTRATION_4_TEST_METHOD_BODY>
+```
+Answer: {"ranking": ["<DEMONSTRATION_4_LABEL>"]}
+
+Example 5:
+```java
+<DEMONSTRATION_5_TEST_METHOD_BODY>
+```
+Answer: {"ranking": ["<DEMONSTRATION_5_LABEL>"]}
+
+Now classify the following test.
+```java
+<TEST_METHOD_BODY>
+```
+
+Output format: {"ranking": ["<most likely label>", "<second>", "<third>"], "reason": "<one sentence>"} (ranking holds up to three labels, most likely first).

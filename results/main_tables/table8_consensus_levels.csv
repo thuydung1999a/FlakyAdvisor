@@ -1,0 +1,4 @@
+consensus,tests_runs,tests_mean_sd,errors_mean_sd,flakylens_acc_mean_sd,after_r1k2_acc_mean_sd
+HIGH,118 / 121 / 118,119.0 ± 1.7,19.3 ± 0.6,83.8 ± 0.2,83.8 ± 0.2
+MEDIUM,68 / 64 / 64,65.3 ± 2.3,19.0 ± 1.0,70.9 ± 0.8,74.5 ± 3.9
+LOW,94 / 95 / 98,95.7 ± 2.1,66.7 ± 1.2,30.3 ± 0.5,64.5 ± 0.7

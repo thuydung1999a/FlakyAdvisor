@@ -1,0 +1,14 @@
+Categories (choose from exactly these six labels):
+- "Async Wait": the test starts asynchronous work (threads, futures, callbacks, remote calls) and does not wait for it reliably (fixed sleep, short timeout, polling).
+- "Concurrency": nondeterminism from the interaction of threads: data races, atomicity violations, deadlocks, unsynchronized shared data.
+- "Time": the outcome depends on wall-clock time, time zone, locale of dates, timing precision or elapsed-time thresholds.
+- "UC": the test assumes a fixed iteration order of an unordered collection or API (HashMap, HashSet, JSON/reflection field order, directory listing).
+- "TOD": the outcome depends on the order tests run in, because of shared state set or left behind by other tests (static fields, files, global configuration, singletons).
+- "Non-flaky": the test is deterministic; there is no flakiness cause.
+
+Classify the following test.
+```java
+<TEST_METHOD_BODY>
+```
+
+Output format: {"ranking": ["<most likely label>", "<second>", "<third>"], "reason": "<one sentence>"} (ranking holds up to three labels, most likely first).

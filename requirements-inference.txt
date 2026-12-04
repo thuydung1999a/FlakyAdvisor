@@ -1,0 +1,11 @@
+# Only for re-running FlakyLens (scripts/flakylens) or querying the LLMs (scripts/llm).
+# The original runs installed these on Kaggle without pinned versions.
+torch
+transformers>=5
+bitsandbytes
+accelerate
+openai
+anthropic
+google-genai
+pandas
+numpy

@@ -1,0 +1,11 @@
+llm,mode,accuracy_range_pp,top1_unchanged_vs_run1_pct
+claude,zero-shot,1.79,86.4 / 86.4
+claude,few-shot,3.21,89.3 / 94.6
+deepseek,zero-shot,3.21,82.1 / 80.7
+deepseek,few-shot,2.14,80.7 / 85.4
+gemini,zero-shot,2.86,95.0 / 93.2
+gemini,few-shot,2.14,93.6 / 93.9
+llama,zero-shot,0.0,100.0 / 100.0
+llama,few-shot,0.0,100.0 / 100.0
+openai,zero-shot,1.79,91.8 / 92.1
+openai,few-shot,1.79,90.4 / 92.1

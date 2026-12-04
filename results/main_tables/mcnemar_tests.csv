@@ -1,0 +1,97 @@
+comparison,mode,run,p
+claude: few-shot vs zero-shot,both,1,2.2361520677804947e-05
+claude: few-shot vs zero-shot,both,2,1.7051434042514302e-08
+claude: few-shot vs zero-shot,both,3,7.660128176212311e-07
+deepseek: few-shot vs zero-shot,both,1,0.048766765904474596
+deepseek: few-shot vs zero-shot,both,2,0.054076031858869555
+deepseek: few-shot vs zero-shot,both,3,0.10812902140605732
+gemini: few-shot vs zero-shot,both,1,0.005401572654591291
+gemini: few-shot vs zero-shot,both,2,0.005401572654591291
+gemini: few-shot vs zero-shot,both,3,0.3603776529357674
+llama: few-shot vs zero-shot,both,1,0.0014896711969493315
+llama: few-shot vs zero-shot,both,2,0.0014896711969493315
+llama: few-shot vs zero-shot,both,3,0.0014896711969493315
+openai: few-shot vs zero-shot,both,1,2.1606683731079102e-07
+openai: few-shot vs zero-shot,both,2,6.677873898297548e-08
+openai: few-shot vs zero-shot,both,3,1.4933903003111482e-09
+R1(k=1) vs FlakyLens,zs,1,0.05994118956699923
+R1(k=1) vs FlakyLens,zs,2,0.02052693371370707
+R1(k=1) vs FlakyLens,zs,3,0.005152397042092064
+R1(k=1) vs FlakyLens,fs,1,2.9304321745456655e-05
+R1(k=1) vs FlakyLens,fs,2,0.00035795527161316536
+R1(k=1) vs FlakyLens,fs,3,7.555811484431396e-05
+R1(k=2) vs FlakyLens,zs,1,0.0005354355028570622
+R1(k=2) vs FlakyLens,zs,2,0.00020372185740785698
+R1(k=2) vs FlakyLens,zs,3,3.3053764732060564e-05
+R1(k=2) vs FlakyLens,fs,1,7.665168380445453e-06
+R1(k=2) vs FlakyLens,fs,2,3.7606121325417525e-05
+R1(k=2) vs FlakyLens,fs,3,3.0159520846423375e-06
+R1(k=3) vs FlakyLens,zs,1,0.0030876764615186394
+R1(k=3) vs FlakyLens,zs,2,0.0011951203200073481
+R1(k=3) vs FlakyLens,zs,3,0.0007172696733945829
+R1(k=3) vs FlakyLens,fs,1,0.0001275387838557407
+R1(k=3) vs FlakyLens,fs,2,0.0010158471941252854
+R1(k=3) vs FlakyLens,fs,3,5.209447200793526e-05
+R1(k=4) vs FlakyLens,zs,1,3.39532271027565e-05
+R1(k=4) vs FlakyLens,zs,2,0.0013187271542847157
+R1(k=4) vs FlakyLens,zs,3,0.0021024015732109547
+R1(k=4) vs FlakyLens,fs,1,0.0003240634687244892
+R1(k=4) vs FlakyLens,fs,2,6.960169412195683e-05
+R1(k=4) vs FlakyLens,fs,3,4.12575900554657e-05
+R1(k=5) vs FlakyLens,zs,1,0.0654296875
+R1(k=5) vs FlakyLens,zs,2,0.1796875
+R1(k=5) vs FlakyLens,zs,3,0.109375
+R1(k=5) vs FlakyLens,fs,1,0.0703125
+R1(k=5) vs FlakyLens,fs,2,0.0703125
+R1(k=5) vs FlakyLens,fs,3,0.021484375
+Pure LLM voting vs FlakyLens,zs,1,0.015432364507309008
+Pure LLM voting vs FlakyLens,zs,2,0.20649820735970995
+Pure LLM voting vs FlakyLens,zs,3,0.1590696518812378
+Pure LLM voting vs FlakyLens,fs,1,0.6062959376939658
+Pure LLM voting vs FlakyLens,fs,2,0.830373009685754
+Pure LLM voting vs FlakyLens,fs,3,0.754651749610499
+LLM + FlakyLens voting vs FlakyLens,zs,1,6.57466324582856e-05
+LLM + FlakyLens voting vs FlakyLens,zs,2,0.00030586400160359517
+LLM + FlakyLens voting vs FlakyLens,zs,3,9.021490107130603e-05
+LLM + FlakyLens voting vs FlakyLens,fs,1,6.169640777642373e-05
+LLM + FlakyLens voting vs FlakyLens,fs,2,3.845911694355664e-05
+LLM + FlakyLens voting vs FlakyLens,fs,3,1.4737715885004832e-05
+R1(k=2): few-shot vs zero-shot,both,1,0.063568115234375
+R1(k=2) vs LLM + FlakyLens voting,zs,1,1.0
+R1(k=2) vs LLM + FlakyLens voting,fs,1,0.09228515625
+R1(k=2): few-shot vs zero-shot,both,2,0.3876953125
+R1(k=2) vs LLM + FlakyLens voting,zs,2,0.5078125
+R1(k=2) vs LLM + FlakyLens voting,fs,2,0.4239501953125
+R1(k=2): few-shot vs zero-shot,both,3,0.26317596435546875
+R1(k=2) vs LLM + FlakyLens voting,zs,3,0.375
+R1(k=2) vs LLM + FlakyLens voting,fs,3,0.14599609375
+without claude vs R1(k=2),zs,1,1.0
+without claude vs R1(k=2),zs,2,1.0
+without claude vs R1(k=2),zs,3,0.625
+without claude vs R1(k=2),fs,1,0.5810546875
+without claude vs R1(k=2),fs,2,0.548828125
+without claude vs R1(k=2),fs,3,0.5810546875
+without deepseek vs R1(k=2),zs,1,1.0
+without deepseek vs R1(k=2),zs,2,0.7265625
+without deepseek vs R1(k=2),zs,3,0.453125
+without deepseek vs R1(k=2),fs,1,0.75390625
+without deepseek vs R1(k=2),fs,2,0.75390625
+without deepseek vs R1(k=2),fs,3,0.75390625
+without gemini vs R1(k=2),zs,1,0.03125
+without gemini vs R1(k=2),zs,2,0.0078125
+without gemini vs R1(k=2),zs,3,0.0390625
+without gemini vs R1(k=2),fs,1,0.09228515625
+without gemini vs R1(k=2),fs,2,0.210113525390625
+without gemini vs R1(k=2),fs,3,0.01171875
+without llama vs R1(k=2),zs,1,0.6875
+without llama vs R1(k=2),zs,2,0.375
+without llama vs R1(k=2),zs,3,0.015625
+without llama vs R1(k=2),fs,1,0.5078125
+without llama vs R1(k=2),fs,2,0.2890625
+without llama vs R1(k=2),fs,3,0.453125
+without openai vs R1(k=2),zs,1,1.0
+without openai vs R1(k=2),zs,2,1.0
+without openai vs R1(k=2),zs,3,0.625
+without openai vs R1(k=2),fs,1,0.11846923828124999
+without openai vs R1(k=2),fs,2,0.210113525390625
+without openai vs R1(k=2),fs,3,0.03857421875
