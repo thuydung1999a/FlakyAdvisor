@@ -2,6 +2,8 @@
 
 Replication package for the paper *FlakyAdvisor: Hybrid Flaky Test Root-Cause Classification with FlakyLens and Large Language Models* (Trieu Thi Thuy Dung, University of Information Technology, VNU-HCM).
 
+Archived on Zenodo: [doi:10.5281/zenodo.24814055](https://doi.org/10.5281/zenodo.24814055) (version 1.0.2).
+
 The package contains every model prediction used in the paper: FlakyLens output for all 8,574 FlakeBench tests, and the five LLMs × two prompting modes × three runs on the 280 flaky tests. It also contains the exact prompts, the scripts that produced the predictions, and the scripts that compute every table and figure. All tables can be regenerated on a CPU in under a minute, without API keys.
 
 ## Contents
@@ -110,8 +112,9 @@ All numbers produced from this package are identical to the author's original ru
 
 - Code in `scripts/`: MIT License (`LICENSE`).
 - Data created for this study (`data/`, `prompts/`, `results/`): CC BY 4.0 (`LICENSE-DATA.md`).
+- The Zenodo record is listed under CC BY 4.0; the scripts keep the MIT License.
 - FlakeBench, the FlakyLens checkpoints and the split files remain under the terms of their authors. The test identifiers in `data/` refer to FlakeBench.
 
 ## Citation
 
-See `CITATION.cff`. Please also cite FlakyLens and FlakeBench (Rahman et al., OOPSLA 2025, DOI 10.1145/3763098).
+Cite this package as: Trieu Thi Thuy Dung, *Replication package for FlakyAdvisor*, version 1.0.2, Zenodo, 2026, doi:10.5281/zenodo.24814055 (see also `CITATION.cff`). Please also cite FlakyLens and FlakeBench (Rahman et al., OOPSLA 2025, DOI 10.1145/3763098).
