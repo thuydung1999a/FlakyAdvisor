@@ -1,33 +1,16 @@
 cff-version: 1.2.0
-message: "If you use this replication package, please cite it as below, together with FlakyLens and FlakeBench."
+message: "If you use this replication package, please cite it as below, together with FlakyLens and FlakeBench (Rahman et al., OOPSLA 2025, DOI 10.1145/3763098)."
 title: "Replication package for FlakyAdvisor: Hybrid Flaky Test Root-Cause Classification with FlakyLens and Large Language Models"
 type: dataset
-version: "1.0.0"
-date-released: "2026-12-02"
+version: "1.0.2"
+date-released: "2026-12-04"
 authors:
   - family-names: "Trieu"
     given-names: "Thi Thuy Dung"
     affiliation: "University of Information Technology, VNU-HCM, Ho Chi Minh City, Vietnam"
-license:
-  - MIT
-  - CC-BY-4.0
+license: "CC-BY-4.0"
 keywords:
   - flaky tests
   - root-cause classification
   - large language models
   - replication package
-references:
-  - type: article
-    title: "Understanding and Improving Flaky Test Classification"
-    authors:
-      - family-names: "Rahman"
-        given-names: "Shanto"
-      - family-names: "Dutta"
-        given-names: "Saikat"
-      - family-names: "Shi"
-        given-names: "August"
-    journal: "Proceedings of the ACM on Programming Languages"
-    volume: 9
-    issue: "OOPSLA2"
-    year: 2025
-    doi: "10.1145/3763098"
