@@ -3,6 +3,7 @@ message: "If you use this replication package, please cite it as below, together
 title: "Replication package for FlakyAdvisor: Hybrid Flaky Test Root-Cause Classification with FlakyLens and Large Language Models"
 type: dataset
 version: "1.0.2"
+doi: 10.5281/zenodo.24814055
 date-released: "2026-12-04"
 authors:
   - family-names: "Trieu"
